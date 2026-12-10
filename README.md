@@ -20,7 +20,15 @@ If you alter a file, notify the owner:
 
 ## Data
 ### Source
-[link to source page / origin of this data] 
+- [Fire Response_Current and Historical](https://data.edmonton.ca/Emergency-Services/Fire-Response_Current-and-Historical/7hsn-idqi), City of Edmonton Open Data. About 976,000 rows from 2011 to now.
+- [City of Edmonton Neighbourhoods (Map View)](https://data.edmonton.ca/City-Administration/City-of-Edmonton-Neighbourhoods-Map-View-/wps4-8auk), City of Edmonton Open Data.
+
+### Download more fire response data
+The export from the portal web page gives only a few recent days. To get full years, run the download script from the repo root:
+
+`python scripts/download_fire_data.py --year 2025`
+
+The script writes `data/Edmonton_Fire_Response_2025.geojson`. One year is about 46 MB. Use `--since 2021` to get several years in one file. GitHub rejects files over 100 MB, so do not commit a file of several years.
 ### Cleaned file
 [path to clean data, stored in the repo, as a .csv]
 
