@@ -32,3 +32,6 @@ The script writes `data/Edmonton_Fire_Response_2025.geojson`. One year is about 
 ### Cleaned file
 [path to clean data, stored in the repo, as a .csv]
 
+
+#### Link to Slides
+[Presentation Link]( https://naitca-my.sharepoint.com/:p:/g/personal/poh2_nait_ca/IQA9UdB3a51bS5rWvlK9bdqUAQKerF5sNpVmlAAZWaZPRbY?e=ZDY20J)
