@@ -7,7 +7,7 @@ If you alter a file, notify the owner:
 | Fraser | [GeoPandasExample.ipynb](./notebooks/GeoPandasExample.ipynb) |
 | Peter | |
 | Viktor | |
-| Cody | |
+| Cody | [EventDurationByType.ipynb](./notebooks/EventDurationByType.ipynb) |
 | Jacob | |
 
 ## Setup
