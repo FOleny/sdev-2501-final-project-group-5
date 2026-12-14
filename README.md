@@ -4,10 +4,10 @@
 If you alter a file, notify the owner:
 | owner | files |
 | ---: | --- |
-| Fraser | [GeoPandasExample.ipynb](./notebooks/GeoPandasExample.ipynb), [CallsByNeighbourhood.ipynb](./notebooks/CallsByNeighbourhood.ipynb), [EventsByNeighbourhood.ipynb](./notebooks/EventsByNeighbourhood.ipynb) |
+| Fraser | [GeoPandasExample.ipynb](./notebooks/GeoPandasExample.ipynb) |
 | Peter | |
 | Viktor | |
-| Cody | [EventTypesByMonth.ipynb](./notebooks/EventTypesByMonth.ipynb), [EventDurationByType.ipynb](./notebooks/EventDurationByType.ipynb) |
+| Cody | |
 | Jacob | |
 
 ## Setup
