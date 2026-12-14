@@ -4,10 +4,10 @@
 If you alter a file, notify the owner:
 | owner | files |
 | ---: | --- |
-| Fraser | [GeoPandasExample.ipynb](./notebooks/GeoPandasExample.ipynb) |
+| Fraser | [GeoPandasExample.ipynb](./notebooks/GeoPandasExample.ipynb), [CallsByNeighbourhood.ipynb](./notebooks/CallsByNeighbourhood.ipynb), [EventsByNeighbourhood.ipynb](./notebooks/EventsByNeighbourhood.ipynb) |
 | Peter | |
 | Viktor | |
-| Cody | [EventTypesByMonth.ipynb](./notebooks/EventTypesByMonth.ipynb) |
+| Cody | [EventTypesByMonth.ipynb](./notebooks/EventTypesByMonth.ipynb), [EventDurationByType.ipynb](./notebooks/EventDurationByType.ipynb) |
 | Jacob | |
 
 ## Setup
@@ -32,3 +32,6 @@ The script writes `data/Edmonton_Fire_Response_2025.geojson`. One year is about 
 ### Cleaned file
 [path to clean data, stored in the repo, as a .csv]
 
+
+#### Link to Slides
+[Presentation Link]( https://naitca-my.sharepoint.com/:p:/g/personal/poh2_nait_ca/IQA9UdB3a51bS5rWvlK9bdqUAQKerF5sNpVmlAAZWaZPRbY?e=ZDY20J)
