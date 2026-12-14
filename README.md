@@ -4,7 +4,7 @@
 If you alter a file, notify the owner:
 | owner | files |
 | ---: | --- |
-| Fraser | [GeoPandasExample.ipynb](./notebooks/GeoPandasExample.ipynb) |
+| Fraser | [GeoPandasExample.ipynb](./notebooks/GeoPandasExample.ipynb), [CallsByNeighbourhood.ipynb](./notebooks/CallsByNeighbourhood.ipynb) |
 | Peter | |
 | Viktor | |
 | Cody | |
