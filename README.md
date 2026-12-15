@@ -5,10 +5,10 @@ If you alter a file, notify the owner:
 | owner | files |
 | ---: | --- |
 | Fraser | [GeoPandasExample.ipynb](./notebooks/GeoPandasExample.ipynb), [CallsByNeighbourhood.ipynb](./notebooks/CallsByNeighbourhood.ipynb), [EventsByNeighbourhood.ipynb](./notebooks/EventsByNeighbourhood.ipynb), [EventDurationByNeighbourhoodPerType](./notebooks/EventDurationByNeighbourhoodPerType.ipynb) |
-| Peter | |
-| Viktor | |
+| Peter | [DispatchesPerMonth.ipynb](./notebooks/DispatchesPerMonth.ipynb), [FireCallsPerWeek.ipynb](./notebooks/FireCallsPerWeek.ipynb), [FireCallsTimeOfDay.ipynb](./notebooks/FireCallsTimeOfDay.ipynb) |
+| Viktor | [DistributionOfEventType.ipynb](./notebooks/DistributionOfEventType.ipynb), [MeanEventDuration.ipynb](./notebooks/MeanEventDuration.ipynb) |
 | Cody | [EventTypesByMonth.ipynb](./notebooks/EventTypesByMonth.ipynb), [EventDurationByType.ipynb](./notebooks/EventDurationByType.ipynb) |
-| Jacob | |
+| Jacob | [EventDurationByNeighbourhoods.ipynb](./notebooks/EventDurationByNeighbourhoods.ipynb) |
 
 ## Setup
 *The project's requirements are stored so you can use a virtual environment and avoid clogging up your device. Though, you're welcome to.*
